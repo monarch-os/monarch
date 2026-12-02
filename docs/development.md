@@ -236,6 +236,8 @@ the checkout that bootstrapped the transition matters. Privileged payloads may
 pin `/usr/share/monarch` when accepting `$MONARCH_PATH` would let user-owned code
 cross a root boundary.
 
+T2 support packages come from the signed CachyOS repository. Hardware setup no longer adds the legacy `[arch-mact2]` repository; system reconciliation removes only the exact stanza Monarch previously appended to `/etc/pacman.conf`. It first checks CachyOS's effective package-signature policy and the three package entries in the local Pacman database. A customized stanza or missing signed replacement stops reconciliation for administrator review. The root-owned helper uses the packaged runtime and checks for concurrent edits before atomically replacing the config. Neither path replaces the CachyOS kernel.
+
 `~/.local/state/monarch/schema` records one installation schema, not individual
 changes. Bump it only for an architectural transition that needs a distinct
 upgrade path, keep `CURRENT_SCHEMA` and `MIN_SUPPORTED_SCHEMA` explicit in

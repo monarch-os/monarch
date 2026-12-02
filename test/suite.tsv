@@ -49,6 +49,7 @@ test/monarch-hermes-test.sh	developer-agents	medium	isolated
 test/monarch-internal-display-test.sh	displays	high	isolated
 test/shell.d/broadcom-driver-test.sh	hardware-detection	medium	isolated
 test/shell.d/hardware-dkms-policy-test.sh	hardware-detection	high	isolated
+test/shell.d/t2-pacman-reconcile-test.sh	package-security	high	isolated
 test/shell.d/hw-gpu-detection-test.sh	hardware-detection	medium	isolated
 test/monarch-kernel-headers-test.sh	kernel-packages	high	isolated
 test/shell.d/limine-kernel-order-reconcile-test.sh	kernel-packages	high	isolated
